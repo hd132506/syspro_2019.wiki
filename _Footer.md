@@ -1,1 +1,0 @@
-<a name="myfootnote1">1</a>: History는 파일을 하나만 두고 쉘이 시작할때마다 초기화되게 하였으나  MacOS의 bash에서 
