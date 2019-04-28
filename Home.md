@@ -44,11 +44,6 @@ cd, history 등의 쉘에 종속적인 명령어 처리 또는 파라미터로 �
 - history: 인자가 없다면 현재 히스토리 출력. 포맷: "(명령 번호)(입력된 시간):(명령어)" 인자로 "refresh"가 들어온다면 .yhistory 파일 재생성
 
 
-
-# [Scratch Papers](https://github.com/hd132506/syspro_2019/wiki/Scratch-papers)
-- 링크 참조
-
-
 # Other discussions
 
 시간/개념 부족으로 개발하지 못한 부분이나 기타 떠오르는 생각들
